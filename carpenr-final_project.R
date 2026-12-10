@@ -14,3 +14,7 @@ table(data$most_frequent_news , data$trust_news_media)
 
 # chi squared test
 chisq.test(table(data$most_frequent_news , data$trust_news_media))
+
+# assess chi-square assumption of expected cell counts
+chisq.test(table(data$most_frequent_news,
+                 data$trust_news_media))$expected
